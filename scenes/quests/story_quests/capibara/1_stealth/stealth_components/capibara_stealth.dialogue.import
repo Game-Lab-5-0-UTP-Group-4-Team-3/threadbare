@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b3s3sehe610dm"
+path="res://.godot/imported/capibara_stealth.dialogue-a4d80c1b69c8b2f13c791a73c5cc9052.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/capibara/1_stealth/stealth_components/capibara_stealth.dialogue"
+dest_files=["res://.godot/imported/capibara_stealth.dialogue-a4d80c1b69c8b2f13c791a73c5cc9052.tres"]
+
+[params]
+
+defaults=true

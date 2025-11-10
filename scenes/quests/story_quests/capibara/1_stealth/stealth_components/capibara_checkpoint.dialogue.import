@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://iisyc02syhde"
+path="res://.godot/imported/capibara_checkpoint.dialogue-94f5c5cceb8dd11dc4a6d6bbfd855930.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/capibara/1_stealth/stealth_components/capibara_checkpoint.dialogue"
+dest_files=["res://.godot/imported/capibara_checkpoint.dialogue-94f5c5cceb8dd11dc4a6d6bbfd855930.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bsduhbvkyolma"
+path="res://.godot/imported/capibara_outro.dialogue-78e0f2b69344ebfceac369640e1d75b4.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/capibara/4_outro/outro_components/capibara_outro.dialogue"
+dest_files=["res://.godot/imported/capibara_outro.dialogue-78e0f2b69344ebfceac369640e1d75b4.tres"]
+
+[params]
+
+defaults=true

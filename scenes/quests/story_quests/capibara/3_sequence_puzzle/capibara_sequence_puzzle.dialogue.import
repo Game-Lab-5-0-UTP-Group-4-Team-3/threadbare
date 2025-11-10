@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dyub4wrnt7i2u"
+path="res://.godot/imported/capibara_sequence_puzzle.dialogue-b25caaf7968bf87a63b0d916589fac15.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/capibara/3_sequence_puzzle/capibara_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/capibara_sequence_puzzle.dialogue-b25caaf7968bf87a63b0d916589fac15.tres"]
+
+[params]
+
+defaults=true
