@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://braa5v4nd0nqf"
+path="res://.godot/imported/NO_EDIT_intro.dialogue-7ddcb83ee5770fb4f028bea982c2e998.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/kusi_inca/0_NO_EDIT_intro/NO_EDIT_intro_components/NO_EDIT_intro.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_intro.dialogue-7ddcb83ee5770fb4f028bea982c2e998.tres"]
+
+[params]
+
+defaults=true
