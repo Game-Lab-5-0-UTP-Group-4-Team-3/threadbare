@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://jkg86j6tfrtk"
+path="res://.godot/imported/NO_EDIT_stealth.dialogue-008f3125cb3aa30d9be14334e6335a1c.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/kusi_inca/1_NO_EDIT_stealth/NO_EDIT_stealth_components/NO_EDIT_stealth.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_stealth.dialogue-008f3125cb3aa30d9be14334e6335a1c.tres"]
+
+[params]
+
+defaults=true

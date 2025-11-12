@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://nuf7njf25oax"
+path="res://.godot/imported/NO_EDIT_combat.dialogue-d46d2bb356e7760ddff01b9fcb39acad.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/kusi_inca/2_NO_EDIT_combat/NO_EDIT_combat_components/NO_EDIT_combat.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_combat.dialogue-d46d2bb356e7760ddff01b9fcb39acad.tres"]
+
+[params]
+
+defaults=true

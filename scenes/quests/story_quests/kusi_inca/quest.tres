@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3 uid="uid://b6gk2f6sdnm05"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_ptu1c"]
+
+[resource]
+script = ExtResource("1_ptu1c")
+first_scene = "uid://c1gdct760l86h"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

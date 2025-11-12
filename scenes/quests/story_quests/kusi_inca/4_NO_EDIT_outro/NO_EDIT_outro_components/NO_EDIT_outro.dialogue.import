@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dpae2uuagplxx"
+path="res://.godot/imported/NO_EDIT_outro.dialogue-0225749485b524b7e729b7cb20f8c512.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/kusi_inca/4_NO_EDIT_outro/NO_EDIT_outro_components/NO_EDIT_outro.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_outro.dialogue-0225749485b524b7e729b7cb20f8c512.tres"]
+
+[params]
+
+defaults=true

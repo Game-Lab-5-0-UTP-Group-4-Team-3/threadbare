@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: The Killa Chronicles Team
+# SPDX-License-Identifier: MPL-2.0
+
+~ start
+El bosque está en silencio. Los seis elementos duermen y sus memorias se han perdido.
+Toca las piedras antiguas para revelar los símbolos que guardan su energía.
+Encuentra los pares que comparten la misma esencia: solo así los guardianes despertarán.
+¿Podrás recordar el orden en que fluye la vida del bosque?
+=> END
+
+~ hint_1
+Escucha al bosque: cada elemento responde con un sonido distinto.
+Tierra ruge, Agua canta, Fuego vibra, Aire sopla, Luz resplandece y Sombra susurra.
+Deja que tus sentidos guíen tu memoria.
+=> END
+
+~ hint_2
+Si los símbolos no coinciden, espera. El bosque te mostrará el camino correcto.
+Los guardianes no castigan los errores, solo ponen a prueba tu paciencia.
+=> END
+
+~ well_done
+Has restaurado el equilibrio. Los seis elementos vuelven a danzar en armonía.
+Una puerta de piedra se eleva, marcada por hilos de luz y sombra.
+“El alma del Tawantinsuyo está escrita en nudos.”
+=> END

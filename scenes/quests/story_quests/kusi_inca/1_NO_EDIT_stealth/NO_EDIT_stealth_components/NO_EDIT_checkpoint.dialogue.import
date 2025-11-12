@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c74x7oxrvtbgv"
+path="res://.godot/imported/NO_EDIT_checkpoint.dialogue-effdbf1f83bc3246fa16ba493de32f3d.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/kusi_inca/1_NO_EDIT_stealth/NO_EDIT_stealth_components/NO_EDIT_checkpoint.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_checkpoint.dialogue-effdbf1f83bc3246fa16ba493de32f3d.tres"]
+
+[params]
+
+defaults=true
